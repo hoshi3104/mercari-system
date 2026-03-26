@@ -1,0 +1,29 @@
+﻿# Core app
+streamlit>=1.40,<2
+openai>=2,<3
+python-dotenv>=1,<2
+
+# Data processing
+numpy>=1.26,<3
+pandas>=2,<3
+scipy>=1.13,<2
+scikit-learn>=1.5,<2
+scikit-image>=0.24,<1
+xgboost>=2,<4
+shap>=0.46,<1
+
+# Image processing
+pillow>=10,<13
+pillow-heif>=0.18,<2
+opencv-python>=4.10,<5
+matplotlib>=3.8,<4
+
+# ML / inference
+tensorflow>=2.16,<3
+keras>=3,<4
+torch>=2.3,<3
+ultralytics>=8.3,<9
+segment-anything>=1.0,<2
+
+# Utilities
+tqdm>=4.66,<5

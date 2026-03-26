@@ -1,0 +1,28 @@
+# Virtual environment
+system-venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.env
+
+# outputs
+outputs/
+system-images/
+detect/
+!detect/
+detect/*
+!detect/Yolo11n-shoesdetection-20250708-135858/
+detect/Yolo11n-shoesdetection-20250708-135858/*
+!detect/Yolo11n-shoesdetection-20250708-135858/weights/
+detect/Yolo11n-shoesdetection-20250708-135858/weights/*
+!detect/Yolo11n-shoesdetection-20250708-135858/weights/last.pt
+!detect/Yolo11n-shoesdetection-20250708-135858/weights/best.pt
+
+# Large model artifacts
+data/models/*.pth
+data/models/*.pt
+data/models/*.keras
+data/models/*.h5
+data/models/*.ckpt
+data/models/*.bin
